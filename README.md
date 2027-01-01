@@ -27,6 +27,6 @@ The source uses 8086/MASM-style syntax and DOS interrupt services. Assemble and 
 - Initializing the data segment
 - DOS program termination using `INT 21h`
 
-## Search keywords
+## Search Keywords
 
-8086, assembly-language, x86-assembly, masm, tasm, cpu-registers, number-systems, low-level-programming, computer-architecture
+8086, 8086-assembly, assembly-language, x86-assembly, masm, tasm, dosbox, low-level-programming, computer-architecture, cpu-registers, general-purpose-registers, number-systems, binary-arithmetic, hexadecimal, data-definition, db-directive, mov-instruction, add-instruction, dos-interrupts, int-21h, input-process-output, ipo-model, memory-addressing, assembly-programming, microprocessor, computer-organization
